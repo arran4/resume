@@ -43,19 +43,28 @@ jobs:
         with:
           typst-version: "0.15.1"
 
-      - name: Get Git reference
-        id: tag
+      - name: Validate build reference
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          MODE: ${{ inputs.mode }}
         run: |
-          if [[ "${{ github.ref_type }}" == "tag" ]]; then
-            REF=${GITHUB_REF#refs/*/}
+          if [[ "$MODE" == update-preview && "$GITHUB_REF" != "refs/heads/$DEFAULT_BRANCH" ]]; then
+            echo "Preview updates must be dispatched from the default branch." >&2
+            exit 1
+          fi
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            REF=${GITHUB_REF#refs/tags/}
+            if [[ ! "$REF" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(-[0-9A-Za-z]+([.-][0-9A-Za-z]+)*)?(\+[0-9A-Za-z]+([.-][0-9A-Za-z]+)*)?$ ]]; then
+              echo "Invalid release tag: $REF" >&2
+              exit 1
+            fi
           else
             REF=${GITHUB_SHA::7}
           fi
-          REF=${REF//\//-}
-          echo "REF=$REF" >> $GITHUB_ENV
+          echo "REF=$REF" >> "$GITHUB_ENV"
 
       - name: Build resume and assets
-        run: ./build.sh "Arran-Ubels-${{ env.REF }}"
+        run: ./build.sh "Arran-Ubels-$REF"
 
       - name: Upload build artifacts
         uses: actions/upload-artifact@v7
@@ -74,14 +83,14 @@ jobs:
       - name: Verify release assets
         if: startsWith(github.ref, 'refs/tags/v') && !contains(github.ref, '-test')
         run: |
-          PDF="Arran-Ubels-${{ env.REF }}.pdf"
+          PDF="Arran-Ubels-$REF.pdf"
           if [[ ! -f "$PDF" ]]; then
             echo "Missing $PDF"
             exit 1
           fi
           PAGES=$(pdfinfo "$PDF" | grep "^Pages:" | awk '{print $2}')
           for ((i=1; i<=PAGES; i++)); do
-            if [[ ! -f "Arran-Ubels-${{ env.REF }}-page-${i}.png" ]]; then
+            if [[ ! -f "Arran-Ubels-$REF-page-${i}.png" ]]; then
               echo "Missing page $i"
               exit 1
             fi
@@ -89,7 +98,7 @@ jobs:
 
   release:
     needs: build
-    if: startsWith(github.ref, 'refs/tags/v') && !contains(github.ref, '-test')
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') && !contains(github.ref, '-test')
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -128,6 +137,12 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 0
+      - name: Verify preview source revision
+        run: |
+          if [[ "$(git rev-parse HEAD)" != "$GITHUB_SHA" ]]; then
+            echo "Default branch changed after dispatch; rerun against its current head." >&2
+            exit 1
+          fi
       - name: Get Git reference
         id: tag
         run: |
@@ -159,10 +174,11 @@ jobs:
           # Push the branch
           git push origin auto/preview-image-update-${{ github.sha }}
 
-          # Create PR from checked-out branch using gh cli with markdown body
+          # Create PR from the checked-out branch.
           gh pr create \
-            --title "Update preview image for ${{ env.REF }}" \
-            --body "Automated update of resume preview image for version ${{ env.REF }}.$\nGenerated from source SHA \`${{ github.sha }}\`." \
-            --base ${{ github.event.repository.default_branch }}
+            --title "Update preview image for $REF" \
+            --body "$(printf 'Automated preview update for %s.\nGenerated from source SHA `%s`.\n' "$REF" "$GITHUB_SHA")" \
+            --base "$DEFAULT_BRANCH"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
