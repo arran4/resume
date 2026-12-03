@@ -46,7 +46,7 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 
 #resume-item[
   - Led serverless and integration initiatives predominantly on AWS across greenfield and modernisation engagements, typically as the sole senior engineer.
-  - Delivered solutions in Go, Java, Kotlin, and Typescript, minimising dependency footprint to improve maintainability for client teams.
+  - Delivered solutions in Go, Java, Kotlin, and TypeScript, minimising dependency footprint to improve maintainability for client teams.
   - Designed an AWS resource auditor to standardise multi-account governance and lint for misconfigurations prior to deployment.
   - Created Jenkins inventory/data lake plugins and CI/CD automations that enabled consistent reporting and operational telemetry.
   - Authored and supported a multi-container Bash/ECS backup platform that continues to protect managed RDS environments.
@@ -60,9 +60,9 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 )
 
 #resume-item[
-  - Took over responsibility for converting designs to a fully-fledged Typescript SvelteKit serverless application handed over before launch to the directors of the client.
+  - Took over responsibility for converting designs to a fully-fledged TypeScript SvelteKit serverless application handed over before launch to the directors of the client.
   - Mentored junior developers with documentation, walkthroughs, and code review, ensuring they could continue delivery post-handover.
-  - Owned CI/CD via AWS SAM and CDN delivery, designing a fully serverless pipeline with supporting JAM stack services.
+  - Owned CI/CD via AWS SAM and CDN delivery, designing a fully serverless pipeline with supporting Jamstack services.
 ]
 
 #resume-entry(
@@ -86,7 +86,7 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 
 #resume-item[
   - Translated, quoted, designed, produced, and supported a complete Excel-to-website conversion of their quoting application, enabling multi-office growth and reducing operational risk.
-  - Delivered a Go (Google App Engine) and Typescript Vue.js platform with GitHub Actions CI to replace legacy Excel 1997 XLM macros.
+  - Delivered a Go (Google App Engine) and TypeScript Vue.js platform with GitHub Actions CI to replace legacy Excel 1997 XLM macros.
 ]
 
 #resume-entry(
@@ -102,7 +102,7 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 ]
 
 #resume-entry(
-  title: "Myob",
+  title: "MYOB",
   location: "Melbourne, Australia",
   date: "2021 - 2022",
   description: "Contract Software Engineer"
@@ -111,7 +111,7 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 #resume-item[
   - Educational role—no development—teaching programming in Python and Django to assist with a career change to DevOps.
   - Guided an operations team through building an SSL certificate management platform, introducing development practices that reduced manual effort.
-  - Taught CA certificate checking and OAuth2 fundamentals, as well as Go programming via feedback, pull request reviews, and educational content.
+  - Taught CA certificate checking and OAuth 2.0 fundamentals, as well as Go programming via feedback, pull request reviews, and educational content.
 ]
 
 #resume-entry(
@@ -123,12 +123,12 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 
 #resume-item[
   - Part of a new team created to assist the marketing team with data integration projects.
-  - Used AWS Lambda, AWS Event Bridge, Apache Airflow, and GCP BigQuery for (mostly) Google Analytics pipelines.
-  - Mostly developed in Typescript, with some Typescript + React development.
+  - Used AWS Lambda, Amazon EventBridge, Apache Airflow, and Google Cloud BigQuery for (mostly) Google Analytics pipelines.
+  - Mostly developed in TypeScript, with some TypeScript + React development.
 ]
 
 #resume-entry(
-  title: "City Of Melbourne",
+  title: "City of Melbourne",
   location: "Melbourne, Australia",
   date: "2019",
   description: "Contract Software Engineer via Cogent"
@@ -140,14 +140,14 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 ]
 
 #resume-entry(
-  title: "Qantas/Jetstar (formally Hooroo)",
+  title: "Qantas/Jetstar (formerly Hooroo)",
   location: "Melbourne, Australia",
   date: "2019",
   description: "Contract Software Engineer via Cogent"
 )
 
 #resume-item[
-  - Short contract assisting the lead developer with day-to-day for a Typescript–RxJS–React-based vertical slice "Jetstar Packages".
+  - Short contract assisting the lead developer with day-to-day for a TypeScript–RxJS–React-based vertical slice "Jetstar Packages".
 ]
 
 #resume-entry(
@@ -171,7 +171,7 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 //
 // #resume-item[
 //   - Went through an accelerator; handled customers, architecture, planning, and finances, etc
-//   - 80% of the dev and ops work: built out a full suite of micro services using Go, React, etcd, Redis, TiDB, and Wrecker (CI), with extensive use of Docker.
+//   - 80% of the dev and ops work: built out a full suite of micro services using Go, React, etcd, Redis, TiDB, and Wercker (CI), with extensive use of Docker.
 //   - Built desktop apps, web apps, and an Android mobile app.
 // ]
 //
@@ -228,7 +228,7 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 //
 // #resume-item[
 //   - Maintained Sun servers (Solaris 8, 9, 10) and Nortel IVRs inside Telstra, Sensis, and various banks and mining companies
-//   - Built internal tools in PHP and built up the KnowledgeBase (a wiki)
+//   - Built internal tools in PHP and built up the knowledge base (a wiki)
 // ]
 
 = Education
@@ -265,7 +265,7 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 
 I am comfortable with most languages; however, these reflect my preferred toolset for senior engagements.
 
-#resume-skill-item("Languages", (strong("Go"), strong("Typescript"), strong("Java"), "Dart", ))
+#resume-skill-item("Languages", (strong("Go"), strong("TypeScript"), strong("Java"), "Dart", ))
 #resume-skill-item("Frameworks", (strong("SvelteKit"), strong("Flutter"), "Vue", "React", ))
 #resume-skill-item("Tools", (strong("GitHub Actions"), "GitLab", "Jenkins", "Octopus Deploy", "AWS SAM CLI", ))
 #resume-skill-item("Cloud & Infra", (strong("AWS Serverless"), "Event-Driven Architectures", "GraalVM", "ECS / Fargate", "Google App Engine", ))
