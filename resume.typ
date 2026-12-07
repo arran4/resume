@@ -20,7 +20,7 @@
 
 = Professional Summary
 
-Full-stack and full-pipeline consultant with a focus on serverless, event-driven, and cloud-native delivery across AWS and modern front-end stacks. Experienced operating as the senior technologist on greenfield and modernisation projects, from discovery and estimation through to deployment, documentation, and handover. Available for contract or permanent work, able to travel up to 25% while primarily working remotely, and able to engage via ABN or payroll partners.
+Full-stack and full-pipeline consultant with a focus on serverless, event-driven, and cloud-native delivery across AWS and modern front-end stacks. Experienced operating as the senior technologist on greenfield and modernisation projects, from discovery and estimation through to deployment, documentation, and handover.
 
 = Experience
 
