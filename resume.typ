@@ -250,15 +250,15 @@ Full-stack and full-pipeline consultant with a focus on serverless, event-driven
 = Projects
 
 #resume-entry(
-  title: "Golang iCal Parser & Serializer",
+  title: "golang-ical — iCalendar library",
   location: [#github-link("arran4/golang-ical")],
   date: "May 2018 - Present",
-  description: "BDFL"
+  description: "Creator and Maintainer"
 )
 
 #resume-item[
-  - Implemented a bi-directional iCal parser and serializer in Go—none that did both existed prior
-  - Maintain, review, and merge contributions
+  - Created a Go library to read, modify and serialise iCalendar data, originally to support automated event invitations and updates when existing libraries did not meet the application's needs.
+  - Maintain the library and review community contributions, with an emphasis on interoperability, round-trip fidelity and compatibility.
 ]
 
 = Core Capabilities
