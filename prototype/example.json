@@ -1,0 +1,56 @@
+{
+  "name": "Example Engineer",
+  "experience": [
+    {
+      "id": "independent",
+      "organisation": "Independent projects",
+      "title": "Software engineering",
+      "start_year": 2025,
+      "end_year": null,
+      "relationship": "independent",
+      "bullets": [
+        {
+          "text": "Design and maintain software."
+        },
+        {
+          "text": "Establish automated verification.",
+          "profiles": [
+            "general",
+            "ai-engineering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consultancy",
+      "organisation": "Example consultancy",
+      "title": "Software engineer",
+      "start_year": 2017,
+      "end_year": 2022,
+      "relationship": "contract",
+      "bullets": [
+        {
+          "text": "Deliver backend integrations.",
+          "profiles": [
+            "general",
+            "backend",
+            "integration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "earlier",
+      "organisation": "Example earlier role",
+      "title": "Developer",
+      "start_year": 2007,
+      "end_year": 2015,
+      "relationship": "employment",
+      "bullets": [
+        {
+          "text": "Maintain application software."
+        }
+      ]
+    }
+  ]
+}

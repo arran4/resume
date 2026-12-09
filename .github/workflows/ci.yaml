@@ -33,6 +33,16 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Set up Go for selection prototype
+        uses: actions/setup-go@v6
+        with:
+          go-version-file: prototype/go.mod
+          cache: false
+
+      - name: Test typed selection prototype
+        working-directory: prototype
+        run: go test ./...
+
       - name: Run codespell
         uses: codespell-project/actions-codespell@v2
         with:
