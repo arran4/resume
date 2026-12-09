@@ -20,7 +20,7 @@
 
 = Professional Summary
 
-Full-stack and full-pipeline consultant with a focus on serverless, event-driven, and cloud-native delivery across AWS and modern front-end stacks. Experienced operating as the senior technologist on greenfield and modernisation projects, from discovery and estimation through to deployment, documentation, and handover.
+Software engineer and consultant with a broad background in application development, systems integration, cloud infrastructure and software delivery. Experienced in taking projects from discovery and design through implementation, deployment and maintenance, developing specialist knowledge where required. Current independent engineering work focuses on open-source software, AI-assisted development, automated verification and maintainable software delivery.
 
 = Experience
 
