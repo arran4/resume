@@ -25,6 +25,19 @@ Software engineer and consultant with a broad background in application developm
 = Experience
 
 #resume-entry(
+  title: "Independent Software Engineering & Open-Source Development",
+  location: "Melbourne, Australia",
+  date: "2025 - Present",
+  description: "Independent projects and open-source maintenance"
+)
+
+#resume-item[
+  - Expanded long-standing open-source work into a broader portfolio of reusable libraries, developer tooling and independent software projects, with a focus on interoperability and maintainability.
+  - Directed AI-assisted development through architectural design, task decomposition, code review, integration testing and release verification.
+  - Introduced automated builds, reusable test environments, linting and regression checks to detect recurring defects and reduce reliance on manual verification.
+]
+
+#resume-entry(
   title: "GenesIT — Transurban (ERT Program)",
   location: "Melbourne, Australia",
   date: "February 2025 - September 2025",
