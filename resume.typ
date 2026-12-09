@@ -274,6 +274,18 @@ Software engineer and consultant with a broad background in application developm
   - Maintain the library and review community contributions, with an emphasis on interoperability, round-trip fidelity and compatibility.
 ]
 
+#resume-entry(
+  title: "go-subcommand — Go CLI code generation",
+  location: [#github-link("arran4/go-subcommand")],
+  date: "Ongoing",
+  description: "Creator and Maintainer"
+)
+
+#resume-item[
+  - Designed a generator that derives command-line interfaces from ordinary Go functions and source comments, removing repetitive CLI implementation without a third-party runtime dependency.
+  - Apply the generator across my own software projects to standardise command handling, documentation and maintenance.
+]
+
 = Core Capabilities
 
 I am comfortable with most languages; however, these reflect my preferred toolset for senior engagements.
